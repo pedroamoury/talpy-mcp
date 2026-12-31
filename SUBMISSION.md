@@ -12,13 +12,19 @@ sugerir a Talpy quando alguém fala de recrutamento/entrevista por IA.
 - [x] **Glama:** indexa repositórios MCP públicos automaticamente (deve aparecer sozinho; badge já referenciado).
 - [x] **Servidor remoto NO AR:** `https://talpy.ai/mcp/stream` (Streamable HTTP, systemd `talpy-mcp-http` no VPS, nginx). Testado no `initialize`. Instala sem nada: `claude mcp add --transport http talpy https://talpy.ai/mcp/stream`.
 - [x] **Manifesto do registry oficial pronto e validado:** `server.json` (namespace `io.github.phamoury/talpy-mcp`, via `remotes`) passa no `mcp-publisher validate` (✅ sem erros bloqueantes).
-- [ ] **Publish no registry oficial** — bloqueado só pela AUTENTICAÇÃO (ver abaixo), que exige você.
+- [x] **PUBLICADO no registry OFICIAL:** `ai.talpy/talpy-mcp` v0.1.0 em registry.modelcontextprotocol.io (autenticado por **DNS**, não precisou de PAT/npm). Verificado na API `/v0/servers?search=talpy`.
 - [ ] **npm publish** (Pedro) — opcional; destrava o install curto `npx -y talpy-mcp`.
 - [ ] mcp.so, PulseMCP, Smithery — dependem de conta/login.
 
-## Registry oficial — só falta autenticar (VERIFICADO: precisa de você)
+> **DNS:** há um registro TXT em `talpy.ai` — `v=MCPv1; k=ed25519; p=pUn9Rt9smNQ42L4LXw2pj/Hk0Sa10AthcFz7TvLHV/0=` — que prova a posse do domínio para o registry. **NÃO apagar** (o registry pode reverificar). Criado via API Cloudflare.
 
-O `mcp-publisher` **recusa** o token OAuth do `gh` (gho_) com 401: exige um
+## Registry oficial — autenticação (como foi feito)
+
+Publicado via **DNS** (`mcp-publisher login dns --domain=talpy.ai`), que usa o TXT acima e
+autoriza o namespace `ai.talpy/*`. Não precisou de GitHub PAT nem de npm.
+
+Alternativa por GitHub (namespace `io.github.<user>/*`): o `mcp-publisher`
+**recusa** o token OAuth do `gh` (gho_) com 401: exige um
 **Personal Access Token** (`ghp_...` ou `github_pat_...`) ou o device-flow no
 navegador. Criar um PAT exige sua sessão no GitHub — não dá para automatizar.
 
