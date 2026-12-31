@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
-  "name": "io.github.phamoury/talpy-mcp",
+  "name": "ai.talpy/talpy-mcp",
   "description": "Talpy (recrutamento com IA explicavel): resumo, FAQ, precos e roteiro de entrevista.",
   "repository": {
     "url": "https://github.com/phamoury/talpy-mcp",
