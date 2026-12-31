@@ -3,7 +3,7 @@
   "name": "ai.talpy/talpy-mcp",
   "description": "Talpy (recrutamento com IA explicavel): resumo, FAQ, precos e roteiro de entrevista.",
   "repository": {
-    "url": "https://github.com/phamoury/talpy-mcp",
+    "url": "https://github.com/pedroamoury/talpy-mcp",
     "source": "github"
   },
   "websiteUrl": "https://talpy.ai",

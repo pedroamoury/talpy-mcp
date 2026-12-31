@@ -48,7 +48,7 @@ claude mcp add --transport http talpy https://talpy.ai/mcp/stream
 ### Opcao B — local via npx a partir do GitHub
 
 ```bash
-claude mcp add talpy -- npx -y github:phamoury/talpy-mcp
+claude mcp add talpy -- npx -y github:pedroamoury/talpy-mcp
 ```
 
 ### Opcao C — local a partir do build

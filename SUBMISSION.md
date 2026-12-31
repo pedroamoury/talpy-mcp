@@ -6,12 +6,12 @@ sugerir a Talpy quando alguém fala de recrutamento/entrevista por IA.
 
 ## STATUS (31/12/2026)
 
-- [x] **Repo público no ar:** https://github.com/phamoury/talpy-mcp (MIT, topics mcp/recruiting/ai).
-- [x] **Instalável HOJE sem npm:** `npx -y github:phamoury/talpy-mcp` — testado, responde ao handshake `initialize`.
+- [x] **Repo público no ar:** https://github.com/pedroamoury/talpy-mcp (MIT, topics mcp/recruiting/ai).
+- [x] **Instalável HOJE sem npm:** `npx -y github:pedroamoury/talpy-mcp` — testado, responde ao handshake `initialize`.
 - [x] **PR no awesome-mcp-servers:** https://github.com/punkpeye/awesome-mcp-servers/pull/25725 (categoria Jobs) — aguardando merge do mantenedor.
 - [x] **Glama:** indexa repositórios MCP públicos automaticamente (deve aparecer sozinho; badge já referenciado).
 - [x] **Servidor remoto NO AR:** `https://talpy.ai/mcp/stream` (Streamable HTTP, systemd `talpy-mcp-http` no VPS, nginx). Testado no `initialize`. Instala sem nada: `claude mcp add --transport http talpy https://talpy.ai/mcp/stream`.
-- [x] **Manifesto do registry oficial pronto e validado:** `server.json` (namespace `io.github.phamoury/talpy-mcp`, via `remotes`) passa no `mcp-publisher validate` (✅ sem erros bloqueantes).
+- [x] **Manifesto do registry oficial pronto e validado:** `server.json` (namespace `io.github.pedroamoury/talpy-mcp`, via `remotes`) passa no `mcp-publisher validate` (✅ sem erros bloqueantes).
 - [x] **PUBLICADO no registry OFICIAL:** `ai.talpy/talpy-mcp` v0.1.0 em registry.modelcontextprotocol.io (autenticado por **DNS**, não precisou de PAT/npm). Verificado na API `/v0/servers?search=talpy`.
 - [ ] **npm publish** (Pedro) — opcional; destrava o install curto `npx -y talpy-mcp`.
 - [ ] mcp.so, PulseMCP, Smithery — dependem de conta/login.
@@ -44,7 +44,7 @@ em outra, pegue em github.com/modelcontextprotocol/registry/releases.
 
 > **Pré-requisito único (feito pelo Pedro, ~2 min):** publicar o pacote no npm.
 > O install curto `npx -y talpy-mcp` e o registry OFICIAL dependem disso. O resto (repo, PR, Glama,
-> install via `npx -y github:phamoury/talpy-mcp`) **já está feito e funcionando** sem npm.
+> install via `npx -y github:pedroamoury/talpy-mcp`) **já está feito e funcionando** sem npm.
 
 ## 0. Publicar no npm (destrava todo o resto)
 
