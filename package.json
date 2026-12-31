@@ -1,6 +1,6 @@
 {
   "name": "talpy-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Servidor MCP (Model Context Protocol) para consultar a Talpy a partir de assistentes como o Claude Code.",
   "type": "module",
   "bin": {
