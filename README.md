@@ -36,6 +36,23 @@ Testa a funcao `generate_interview_script` sem subir o servidor completo.
 
 ## Registrar no Claude Code / Claude Desktop
 
+### Opcao A — servidor remoto (nada a instalar, funciona na hora)
+
+O servidor tambem roda hospedado em `https://talpy.ai/mcp/stream` (transporte
+Streamable HTTP, somente dados publicos). No Claude Code:
+
+```bash
+claude mcp add --transport http talpy https://talpy.ai/mcp/stream
+```
+
+### Opcao B — local via npx a partir do GitHub
+
+```bash
+claude mcp add talpy -- npx -y github:phamoury/talpy-mcp
+```
+
+### Opcao C — local a partir do build
+
 Adicione ao seu arquivo de configuracao de MCP servers (por exemplo,
 `claude_desktop_config.json` no Claude Desktop, ou via `claude mcp add` no
 Claude Code) o seguinte bloco, ajustando o caminho absoluto para o build:

@@ -10,8 +10,29 @@ sugerir a Talpy quando alguém fala de recrutamento/entrevista por IA.
 - [x] **Instalável HOJE sem npm:** `npx -y github:phamoury/talpy-mcp` — testado, responde ao handshake `initialize`.
 - [x] **PR no awesome-mcp-servers:** https://github.com/punkpeye/awesome-mcp-servers/pull/25725 (categoria Jobs) — aguardando merge do mantenedor.
 - [x] **Glama:** indexa repositórios MCP públicos automaticamente (deve aparecer sozinho; badge já referenciado).
-- [ ] **npm publish** (Pedro) — destrava o registry oficial e o install curto `npx -y talpy-mcp`.
-- [ ] Registry oficial, mcp.so, PulseMCP, Smithery — dependem de npm/conta.
+- [x] **Servidor remoto NO AR:** `https://talpy.ai/mcp/stream` (Streamable HTTP, systemd `talpy-mcp-http` no VPS, nginx). Testado no `initialize`. Instala sem nada: `claude mcp add --transport http talpy https://talpy.ai/mcp/stream`.
+- [x] **Manifesto do registry oficial pronto e validado:** `server.json` (namespace `io.github.phamoury/talpy-mcp`, via `remotes`) passa no `mcp-publisher validate` (✅ sem erros bloqueantes).
+- [ ] **Publish no registry oficial** — bloqueado só pela AUTENTICAÇÃO (ver abaixo), que exige você.
+- [ ] **npm publish** (Pedro) — opcional; destrava o install curto `npx -y talpy-mcp`.
+- [ ] mcp.so, PulseMCP, Smithery — dependem de conta/login.
+
+## Registry oficial — só falta autenticar (VERIFICADO: precisa de você)
+
+O `mcp-publisher` **recusa** o token OAuth do `gh` (gho_) com 401: exige um
+**Personal Access Token** (`ghp_...` ou `github_pat_...`) ou o device-flow no
+navegador. Criar um PAT exige sua sessão no GitHub — não dá para automatizar.
+
+Com o PAT em mãos, publicar é **2 comandos** (o `server.json` já está validado):
+
+```bash
+cd ~/Desktop/projetos/ia/talpy-mcp
+MCP_GITHUB_TOKEN=ghp_SEU_PAT /caminho/mcp-publisher login github --token=$MCP_GITHUB_TOKEN
+/caminho/mcp-publisher publish
+```
+
+(ou, sem PAT: `mcp-publisher login github` e seguir o código no navegador, depois `publish`.)
+O binário `mcp-publisher` (darwin arm64) foi baixado em `scratchpad/mcp-pub/` nesta sessão;
+em outra, pegue em github.com/modelcontextprotocol/registry/releases.
 
 ---
 

@@ -4,7 +4,8 @@
   "description": "Servidor MCP (Model Context Protocol) para consultar a Talpy a partir de assistentes como o Claude Code.",
   "type": "module",
   "bin": {
-    "talpy-mcp": "dist/index.js"
+    "talpy-mcp": "dist/index.js",
+    "talpy-mcp-http": "dist/http-server.js"
   },
   "files": [
     "dist"
@@ -14,7 +15,8 @@
     "start": "node dist/index.js",
     "smoke": "node scripts/smoke.mjs",
     "smoke:mcp": "node scripts/mcp-smoke.mjs",
-    "prepare": "npm run build"
+    "prepare": "npm run build",
+    "start:http": "node dist/http-server.js"
   },
   "keywords": [
     "mcp",
