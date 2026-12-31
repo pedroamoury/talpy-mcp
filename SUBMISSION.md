@@ -4,8 +4,20 @@ Objetivo: fazer o `talpy-mcp` aparecer nos diretórios que os assistentes e usu�
 para descobrir e instalar servidores MCP. Quanto mais listado, maior a chance de o Claude Code
 sugerir a Talpy quando alguém fala de recrutamento/entrevista por IA.
 
+## STATUS (31/12/2026)
+
+- [x] **Repo público no ar:** https://github.com/phamoury/talpy-mcp (MIT, topics mcp/recruiting/ai).
+- [x] **Instalável HOJE sem npm:** `npx -y github:phamoury/talpy-mcp` — testado, responde ao handshake `initialize`.
+- [x] **PR no awesome-mcp-servers:** https://github.com/punkpeye/awesome-mcp-servers/pull/25725 (categoria Jobs) — aguardando merge do mantenedor.
+- [x] **Glama:** indexa repositórios MCP públicos automaticamente (deve aparecer sozinho; badge já referenciado).
+- [ ] **npm publish** (Pedro) — destrava o registry oficial e o install curto `npx -y talpy-mcp`.
+- [ ] Registry oficial, mcp.so, PulseMCP, Smithery — dependem de npm/conta.
+
+---
+
 > **Pré-requisito único (feito pelo Pedro, ~2 min):** publicar o pacote no npm.
-> Tudo o mais abaixo depende disso, porque os registries instalam via `npx -y talpy-mcp`.
+> O install curto `npx -y talpy-mcp` e o registry OFICIAL dependem disso. O resto (repo, PR, Glama,
+> install via `npx -y github:phamoury/talpy-mcp`) **já está feito e funcionando** sem npm.
 
 ## 0. Publicar no npm (destrava todo o resto)
 
