@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "ai.talpy/talpy-mcp",
+  "description": "Consulte a Talpy (recrutamento com IA explicável) a partir de assistentes como o Claude: resumo, FAQ, resumo de preços e geração de roteiro de entrevista por competência. Apenas dados públicos.",
+  "repository": {
+    "url": "https://github.com/phamoury/talpy-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://talpy.ai",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "talpy-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": []
+    }
+  ]
+}
